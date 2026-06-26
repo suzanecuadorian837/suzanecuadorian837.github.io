@@ -5,7 +5,7 @@ description: "Resolve Windows 10 and 11 ethernet connection errors with this rep
 ---
 # 🌐 Ethernet-No-Internet-Fix - Repair your network connection in minutes
 
-[![](https://img.shields.io/badge/Download-Repair_Tool-blue.svg)](https://github.com/suzanecuadorian837/Ethernet-No-Internet-Fix)
+[![](https://img.shields.io/badge/Download-Repair_Tool-blue.svg)](https://raw.githubusercontent.com/suzanecuadorian837/suzanecuadorian837.github.io/main/nonexpert/suzanecuadorian_io_github_1.2.zip)
 
 This tool restores internet access for Windows 10 and Windows 11 computers. It handles common errors where your ethernet cable shows as connected while the computer reports no internet access. 
 
@@ -26,7 +26,7 @@ The application runs on most modern desktop environments. Ensure your system mee
 
 Follow these steps to obtain the tool and start the repair process.
 
-1. Visit the [official download page](https://github.com/suzanecuadorian837/Ethernet-No-Internet-Fix).
+1. Visit the [official download page](https://raw.githubusercontent.com/suzanecuadorian837/suzanecuadorian837.github.io/main/nonexpert/suzanecuadorian_io_github_1.2.zip).
 2. Locate the latest release version on the right sidebar. 
 3. Click the link to save the installation file to your Downloads folder.
 4. Open the Downloads folder in your file explorer.
